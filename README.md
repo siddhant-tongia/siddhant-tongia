@@ -3,7 +3,7 @@
   <p><strong>B.Tech CSE @ SGSITS Indore (2025–2029) &nbsp;|&nbsp; Backend Engineering &bull; Applied AI &bull; C++ DSA</strong></p>
   <p>
     <a href="mailto:tongiasiddhant42@gmail.com">tongiasiddhant42@gmail.com</a> &nbsp;&bull;&nbsp;
-    <a href="https://www.linkedin.com/in/siddhant-tongia-32544a3a0">LinkedIn</a> &nbsp;&bull;&nbsp;
+    <a href="https://www.linkedin.com/in/siddhant-tongia">LinkedIn</a> &nbsp;&bull;&nbsp;
     <a href="https://leetcode.com/u/Siddhant222008/">LeetCode</a> &nbsp;&bull;&nbsp;
     <a href="https://www.geeksforgeeks.org/user/siddhant-tongia">GeeksforGeeks</a>
   </p>
